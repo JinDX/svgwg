@@ -3269,7 +3269,7 @@ setMatrix(<var>matrix</var>) is called, the following steps are run:</p>
   <li>Let <var>newMatrix</var> be the result of <code><a href="https://drafts.csswg.org/geometry-1/#dommatrixreadonly" class="idlinterface">DOMMatrixReadOnly</a>.fromMatrix(<var>matrix</var>)</code>,
   including the <a href="https://drafts.csswg.org/geometry-1/#dommatrixinit-dictionary">validate and fix-up</a> steps for missing values.
   If that method throws an error, then re-throw that error and abort these steps.</li>
-  <li>If <var>newMatrix</var>.is2D() would return true,
+  <li>If <var>newMatrix</var>.<a href="https://drafts.csswg.org/geometry-1/#dom-dommatrixreadonly-is2d">is2D</a> is true,
   then set the {{SVGTransform}} object's
   [=value (TransformValue)|value=] to a <span class="prop-value">matrix(…)</span>
   value that represents the same matrix as <var>newMatrix</var>.</li>
